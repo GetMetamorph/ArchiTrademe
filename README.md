@@ -1,5 +1,5 @@
 # ArchiTrademe
-Projet ArchiTradeMe par Driss Kanouni et Brandon Jiout dans le cadre de la soutenance d'Architecture Logiciel
+Projet ArchiTradeMe dans le cadre de la soutenance d'Architecture Logiciel
 
 # Contexte
 ArchiTradeMe est une jeune startup visant à lancer sa plateforme de mise en relation entre des architectes et des clients.
